@@ -1,6 +1,6 @@
 # I tried to make Codex cheaper by capping tool output. The setting did nothing.
 
-*Draft. Tech in General experiment #008. Numbers are from 30 headless Codex runs on 2026-10-14.*
+*Tech in General. Numbers are from 30 headless Codex runs on 2026-10-14.*
 
 There's a claim going around about coding agents: cut the tool output the agent sees, and the bill can go *up*. One study cut 38.4% of tool output and cost rose 6.8%, because the agent took more turns to find what it lost. I wanted to check that on Codex CLI, which has a config key for exactly this: `tool_output_token_limit`.
 
@@ -50,4 +50,4 @@ About 85% of every run's input tokens were cache reads, which cost $0.10 per mil
 
 On Codex 0.162.1, `tool_output_token_limit` didn't change what the model saw in my runs, so don't expect it to save you anything. If you want smaller tool output, tell the model in the prompt or in AGENTS.md to cap each call or grep for what it needs. On small tasks that saved about a quarter of the cost and broke nothing.
 
-*Code, raw logs and the full table: repo `008-codex-tool-output-caps`.*
+*Code, raw logs and the full table: repo `codex-tool-output-caps`.*

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarise results/runs.csv for #008 and draw results/chart.png."""
+"""Summarise results/runs.csv and draw results/chart.png."""
 import os
 import pandas as pd
 import matplotlib

@@ -1,4 +1,4 @@
-# #008 Tool-output caps that backfire (Codex CLI)
+# Tool-output caps that backfire? (Codex CLI)
 
 **Question.** If you cap how much tool output Codex keeps (`tool_output_token_limit`), do you save money, or does the agent just take more turns and cost more (the cited result: cutting 38.4% of tool output raised cost 6.8%)?
 
@@ -21,7 +21,6 @@
 ## Exact commands
 
 ```bash
-source /workspace/tools/setup.sh
 # one run (what the driver does for each line of scripts/jobs.txt / jobs_promptcap.txt)
 python3 scripts/harness/run_one.py --exp . --cond cap256 --task scripts/harness/fixtures/N01_median --rep 1 \
   --cfg tool_output_token_limit=256 --timeout 600
@@ -33,7 +32,7 @@ scripts/harness/driver.sh scripts/jobs_rep3.txt 1 results/driver_rep3.log
 # tool output the model saw, from the local session rollouts (columns then renamed into results/tool_output_seen.csv)
 python3 scripts/tool_output_seen.py results/runs.csv /tmp/seen.csv
 # analysis
-/workspace/tools/mlenv/bin/python scripts/analyze.py
+python scripts/analyze.py
 ```
 
 `run_one.py` copies the fixture to a fresh temp dir, runs `codex exec --json`, and saves the raw event stream to `results/raw/<cond>__<task>__r<rep>.jsonl`. It reads token usage from the `turn.completed` event and turn/tool counts from the local session rollout, runs the check, and appends one row to `results/runs.csv`. `results/tool_output_seen.csv` holds the size of the tool output actually fed back to the model, taken from the session rollouts.

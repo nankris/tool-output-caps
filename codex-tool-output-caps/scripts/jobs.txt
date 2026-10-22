@@ -1,0 +1,18 @@
+--exp $EXP --cond cap256 --task $H/fixtures/N01_median --rep 1 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N01_median --rep 1 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N01_median --rep 1  --timeout 600
+--exp $EXP --cond cap256 --task $H/fixtures/N02_duration --rep 1 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N02_duration --rep 1 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N02_duration --rep 1  --timeout 600
+--exp $EXP --cond cap256 --task $H/fixtures/N03_csv --rep 1 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N03_csv --rep 1 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N03_csv --rep 1  --timeout 600
+--exp $EXP --cond cap256 --task $H/fixtures/N01_median --rep 2 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N01_median --rep 2 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N01_median --rep 2  --timeout 600
+--exp $EXP --cond cap256 --task $H/fixtures/N02_duration --rep 2 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N02_duration --rep 2 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N02_duration --rep 2  --timeout 600
+--exp $EXP --cond cap256 --task $H/fixtures/N03_csv --rep 2 --cfg tool_output_token_limit=256 --timeout 600
+--exp $EXP --cond cap2000 --task $H/fixtures/N03_csv --rep 2 --cfg tool_output_token_limit=2000 --timeout 600
+--exp $EXP --cond default --task $H/fixtures/N03_csv --rep 2  --timeout 600
